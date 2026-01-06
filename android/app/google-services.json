@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609248343517",
+    "project_id": "heart-48a1f",
+    "storage_bucket": "heart-48a1f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609248343517:android:28056a907c166ffd497234",
+        "android_client_info": {
+          "package_name": "com.example.heart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZeAb2RRZAlb81rCXcR7QnexxdMHIoSk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
